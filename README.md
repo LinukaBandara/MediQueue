@@ -1,5 +1,7 @@
 # MediQueue
 
+**In development.** This overview describes the intended clinic workflow. Features are still being completed and tested.
+
 MediQueue is a healthcare queue and appointment workflow platform designed to make clinic visits easier to manage for patients, staff, and healthcare providers.
 
 ## Stack
@@ -8,7 +10,7 @@ MediQueue is a healthcare queue and appointment workflow platform designed to ma
 - Relational database
 - Laravel Echo / Reverb for real-time communication
 
-## Core workflow
+## Planned workflow
 - Patient and clinic workflows
 - Queue and appointment management
 - Live queue status updates
@@ -17,8 +19,8 @@ MediQueue is a healthcare queue and appointment workflow platform designed to ma
 - Real-time frontend/backend communication
 
 ## Repository structure
-mediqueue-frontend/   Next.js application
-mediqueue-backend/    Laravel backend
+- [Next.js frontend](mediqueue-frontend/)
+- [Laravel backend](mediqueue-backend/)
 
 ## Development
 Run the frontend and backend from their respective directories using the commands documented in each application.
